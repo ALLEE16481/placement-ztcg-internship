@@ -1,0 +1,30 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# Keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+
+# Secrets
+secrets/
+*.secret
+credentials.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs (keep the generator, not its output)
+logs/*.jsonl
